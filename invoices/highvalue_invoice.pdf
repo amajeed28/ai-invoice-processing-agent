@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<</Type /Catalog /Pages 2 0 R>>
+endobj
+2 0 obj
+<</Type /Pages /Kids [3 0 R] /Count 1>>
+endobj
+3 0 obj
+<</Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources <</Font <</F1 5 0 R>>>>>>
+endobj
+4 0 obj
+<</Length 2935>>
+stream
+BT /F1 22 Tf 1 0 0 1 72 720 Tm (INVOICE) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 685 Tm (Invoice Number: INV-2024-0099) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 670 Tm (Invoice Date:   2024-12-01) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 655 Tm (Due Date:       2024-12-31) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 640 Tm (Payment Terms:  Net 30) Tj ET
+BT /F1 12 Tf 1 0 0 1 72 608 Tm (Bill To:) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 593 Tm (Global Ventures Inc.) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 579 Tm (Attn: Finance Department) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 565 Tm (999 Corporate Blvd, Floor 22) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 551 Tm (Chicago, IL  60601) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 537 Tm (finance@globalventures.com) Tj ET
+BT /F1 12 Tf 1 0 0 1 350 608 Tm (From:) Tj ET
+BT /F1 11 Tf 1 0 0 1 350 593 Tm (CloudInfra Partners LLC) Tj ET
+BT /F1 11 Tf 1 0 0 1 350 579 Tm (789 Data Center Way) Tj ET
+BT /F1 11 Tf 1 0 0 1 350 565 Tm (Austin, TX  78701) Tj ET
+BT /F1 11 Tf 1 0 0 1 350 551 Tm (invoices@cloudinfra.io) Tj ET
+BT /F1 11 Tf 1 0 0 1 350 537 Tm (EIN: 98-7654321) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 505 Tm (Description) Tj ET
+BT /F1 11 Tf 1 0 0 1 320 505 Tm (Qty) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 505 Tm (Unit Price) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 505 Tm (Amount) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 489 Tm (Cloud Infrastructure Setup \(Enterprise\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 320 489 Tm (1) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 489 Tm ($12,000.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 489 Tm ($12,000.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 474 Tm (Dedicated Server Nodes \(24-month lease\)) Tj ET
+BT /F1 11 Tf 1 0 0 1 320 474 Tm (4) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 474 Tm ($3,500.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 474 Tm ($14,000.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 459 Tm (Security Audit & Compliance Review) Tj ET
+BT /F1 11 Tf 1 0 0 1 320 459 Tm (1) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 459 Tm ($8,500.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 459 Tm ($8,500.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 444 Tm (24/7 Managed Operations - 12 months) Tj ET
+BT /F1 11 Tf 1 0 0 1 320 444 Tm (1) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 444 Tm ($6,000.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 444 Tm ($6,000.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 429 Tm (Data Migration & Integration Services) Tj ET
+BT /F1 11 Tf 1 0 0 1 320 429 Tm (1) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 429 Tm ($4,500.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 429 Tm ($4,500.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 398 Tm (Subtotal:) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 398 Tm ($45,000.00) Tj ET
+BT /F1 11 Tf 1 0 0 1 370 384 Tm (Tax \(8.25%\):) Tj ET
+BT /F1 11 Tf 1 0 0 1 460 384 Tm ($3,712.50) Tj ET
+BT /F1 13 Tf 1 0 0 1 370 366 Tm (TOTAL DUE:) Tj ET
+BT /F1 13 Tf 1 0 0 1 460 366 Tm ($48,712.50) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 335 Tm (Currency: USD) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 321 Tm (Bank: Texas Capital Bank) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 307 Tm (Account: 9876543210   Routing: 111000614) Tj ET
+BT /F1 10 Tf 1 0 0 1 72 280 Tm (Please include invoice number on all payments. Thank you for your business!) Tj ET
+
+endstream
+endobj
+5 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding>>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000111 00000 n 
+0000000231 00000 n 
+0000003216 00000 n 
+trailer
+<</Size 6 /Root 1 0 R>>
+startxref
+3311
+%%EOF

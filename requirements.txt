@@ -1,0 +1,5 @@
+anthropic
+PyPDF2
+pydantic
+python-dotenv
+pandas

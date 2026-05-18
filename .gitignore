@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Outputs (generated at runtime — not source)
+processed/
+outputs/
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
